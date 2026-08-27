@@ -1,4 +1,4 @@
-function changeMessage() {
-    document.getElementById("message").innerText =
-        "CI/CD is working!";
+function showMessage() {
+    document.getElementById("message").innerHTML =
+        "Website is working successfully!";
 }

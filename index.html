@@ -3,17 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My CI/CD Website</title>
+    <title>CI/CD Demo</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>My CI/CD Website</h1>
+    <div class="container">
+        <h1>My CI/CD Website 🚀</h1>
 
-    <p id="message">Welcome to my website!</p>
+        <p>This website is deployed using Jenkins.</p>
 
-    <button onclick="changeMessage()">Click Me</button>
+        <button onclick="showMessage()">
+            Click Me
+        </button>
+
+        <p id="message"></p>
+    </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
